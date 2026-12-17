@@ -4,6 +4,10 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+<p align="center">
+  <img src="./assets/architecture.gif" alt="my_parseq_ocr Bird's-Eye Architecture" width="100%" />
+</p>
+
 This repo is an extension built on top of [`baudm/parseq`](https://github.com/baudm/parseq). It adds a clean dataset builder, a warm-start fine-tuning script, a thread-safe inference wrapper, and multi-filter voting for reading noisy, distorted text fast (~30-50ms on GPU, ~80ms on CPU).
 
 ## What I Added on Top of `baudm/parseq`
