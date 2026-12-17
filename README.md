@@ -11,7 +11,7 @@
 This repo is an extension built on top of [`baudm/parseq`](https://github.com/baudm/parseq). It adds a clean dataset builder, a warm-start fine-tuning script, a thread-safe inference wrapper, and multi-filter voting for reading noisy, distorted text fast (~30-50ms on GPU, ~80ms on CPU).
 
 > [!NOTE]
-> **Research & Benchmarking Scope:** This project was built to practice PyTorch fine-tuning, dataset deduplication, and low-latency OCR inference on hard distorted alphanumeric text (similar to public distorted-text/CAPTCHA OCR benchmarks). It is intended strictly for computer vision research, OCR robustness testing, and authorized QA environments, not for bypassing security controls on live websites.
+> **Research & Proof-of-Concept Scope:** This project was built to practice PyTorch fine-tuning, dataset deduplication, and low-latency OCR inference. The distorted text/CAPTCHA-style samples were used strictly as a proof-of-concept stress test to benchmark OCR accuracy on hard warped fonts, not for bypassing security controls on live websites.
 
 ## What I Added on Top of `baudm/parseq`
 
